@@ -1,0 +1,16 @@
+.flex-demo {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 16px;
+}
+
+.flex-demo > div {
+  flex: 1 1 120px;
+  height: 80px;
+  background: gray;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  font-weight: bold;
+}
